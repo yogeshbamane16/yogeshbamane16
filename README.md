@@ -1,5 +1,5 @@
 <!-- Professional Intro Header (Kabir-style, clean & minimal) -->
-# Hello, I'm Yogeshwar
+# Hello, I'm Yogeshwar 😉
 
 <p align="left">
   <a href="https://linkedin.com/in/yogeshwaralpha">
