@@ -5,7 +5,7 @@
 
 <!-- Rajini-Style SUPER / YOGESHWAR / CONTRIBUTOR Intro -->
 <p align="center">
-  <img src="./super-contributor.svg?v=5" alt="Super Contributor Intro" width="100%" />
+  <img src="https://raw.githubusercontent.com/yogeshbamane16/yogeshbamane16/main/super-contributor.svg" alt="Super Contributor Intro" width="100%" />
 </p>
 
 <!-- Hacktoberfest Badges (Right Below the Title Card) -->
