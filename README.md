@@ -5,7 +5,7 @@
 
 <!-- Rajini-Style SUPER / YOGESHWAR / CONTRIBUTOR Intro -->
 <p align="center">
-  <img src="./super-contributor.svg" alt="Super Contributor Intro" width="100%" />
+  <img src="./super-contributor.gif" alt="Super Contributor Intro" width="100%" />
 </p>
 
 <!-- Hacktoberfest Badges (Right Below the Title Card) -->
@@ -20,7 +20,7 @@
 
 <!-- Social Links -->
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://linkedin.com/in/yogeshwaralpha">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/YOUR_X_HANDLE">
