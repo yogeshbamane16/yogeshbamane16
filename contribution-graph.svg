@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="210" viewBox="0 0 860 210" role="img" aria-label="41 contributions in the last year">
+  <title>yogeshbamane16 contributions in the last year</title>
+  <defs>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#8b949e" stop-opacity="0.06" />
+    </linearGradient>
+    <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="860" height="210" rx="8" fill="#0d1117" />
+
+  <!-- Left: Total contributions -->
+  <text x="56" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="60" font-weight="700" fill="#e6edf3">41</text>
+  <text x="56" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" fill="#8b949e">contributions in the last year</text>
+
+  <!-- Right: Active days & Best week -->
+  <text x="804" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" fill="#e6edf3">16</text>
+  <text x="804" y="68" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#8b949e">active days</text>
+
+  <text x="804" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="700" fill="#e6edf3">17</text>
+  <text x="804" y="116" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#8b949e">best week</text>
+
+  <!-- Weekly sparkline area chart -->
+  <path d="M 56.0 192.0 L 70.4 192.0 L 84.8 192.0 L 99.2 192.0 L 113.5 192.0 L 127.9 192.0 L 142.3 192.0 L 156.7 192.0 L 171.1 192.0 L 185.5 188.5 L 199.8 184.9 L 214.2 188.5 L 228.6 192.0 L 243.0 192.0 L 257.4 192.0 L 271.8 192.0 L 286.2 192.0 L 300.5 192.0 L 314.9 192.0 L 329.3 192.0 L 343.7 192.0 L 358.1 192.0 L 372.5 192.0 L 386.8 192.0 L 401.2 192.0 L 415.6 188.5 L 430.0 192.0 L 444.4 192.0 L 458.8 192.0 L 473.2 192.0 L 487.5 192.0 L 501.9 192.0 L 516.3 192.0 L 530.7 192.0 L 545.1 192.0 L 559.5 192.0 L 573.8 192.0 L 588.2 192.0 L 602.6 192.0 L 617.0 192.0 L 631.4 188.5 L 645.8 188.5 L 660.2 192.0 L 674.5 132.0 L 688.9 177.9 L 703.3 188.5 L 717.7 192.0 L 732.1 192.0 L 746.5 188.5 L 760.8 192.0 L 775.2 188.5 L 789.6 192.0 L 804.0 156.7 L 804.0 192.0 L 56.0 192.0 Z" fill="url(#areaGrad)" />
+  <path d="M 56.0 192.0 L 70.4 192.0 L 84.8 192.0 L 99.2 192.0 L 113.5 192.0 L 127.9 192.0 L 142.3 192.0 L 156.7 192.0 L 171.1 192.0 L 185.5 188.5 L 199.8 184.9 L 214.2 188.5 L 228.6 192.0 L 243.0 192.0 L 257.4 192.0 L 271.8 192.0 L 286.2 192.0 L 300.5 192.0 L 314.9 192.0 L 329.3 192.0 L 343.7 192.0 L 358.1 192.0 L 372.5 192.0 L 386.8 192.0 L 401.2 192.0 L 415.6 188.5 L 430.0 192.0 L 444.4 192.0 L 458.8 192.0 L 473.2 192.0 L 487.5 192.0 L 501.9 192.0 L 516.3 192.0 L 530.7 192.0 L 545.1 192.0 L 559.5 192.0 L 573.8 192.0 L 588.2 192.0 L 602.6 192.0 L 617.0 192.0 L 631.4 188.5 L 645.8 188.5 L 660.2 192.0 L 674.5 132.0 L 688.9 177.9 L 703.3 188.5 L 717.7 192.0 L 732.1 192.0 L 746.5 188.5 L 760.8 192.0 L 775.2 188.5 L 789.6 192.0 L 804.0 156.7" fill="none" stroke="#c9d1d9" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Glowing live endpoint dot -->
+  <circle cx="804.0" cy="156.7" r="9" fill="url(#dotGlow)" />
+  <circle cx="804.0" cy="156.7" r="3.8" fill="#ffffff" />
+</svg>
