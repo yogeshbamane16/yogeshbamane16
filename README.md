@@ -61,6 +61,18 @@
 
 ---
 
+<!-- Coding Profiles -->
+### `Coding Profiles`
+
+| Platform | Handle | Profile |
+| :--- | :--- | :---: |
+| <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /> | `Yogeshwar_Bamane_16` | <a href="https://codeforces.com/profile/Yogeshwar_Bamane_16"><img src="https://img.shields.io/badge/Visit%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces Profile" /></a> |
+| <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /> | `yogeshwar_16` | <a href="https://www.codechef.com/users/yogeshwar_16"><img src="https://img.shields.io/badge/Visit%20Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef Profile" /></a> |
+| <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /> | `Yogiverse` | <a href="https://leetcode.com/u/Yogiverse/"><img src="https://img.shields.io/badge/Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" /></a> |
+| <img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDMgMjBoMy42bDEuOS00aDdsMS45IDRIMjFMMTIgMnptMCA1LjZMMTQuMyAxM0g5LjdMMTIgNy42eiIvPjwvc3ZnPg%3D%3D" alt="AtCoder" /> | `yogesh_bamane` | <a href="https://atcoder.jp/users/yogesh_bamane"><img src="https://img.shields.io/badge/Visit%20Profile-222222?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDMgMjBoMy42bDEuOS00aDdsMS45IDRIMjFMMTIgMnptMCA1LjZMMTQuMyAxM0g5LjdMMTIgNy42eiIvPjwvc3ZnPg%3D%3D" alt="AtCoder Profile" /></a> |
+
+---
+
 <!-- About Section (Harsh-style) -->
 ### `about`
 
