@@ -38,7 +38,9 @@
 
 ---
 
-<!-- Hacktoberfest Badges -->
+<!-- Open Source Gigs / Hacktoberfest Badges -->
+### `Open Source Gigs`
+
 <p align="center">
   <a href="https://hacktoberfest.com/">
     <img src="https://img.shields.io/badge/Hacktoberfest-2026-FF8AE2?style=for-the-badge&logo=hacktoberfest&logoColor=181717" alt="Hacktoberfest 2026" />
@@ -46,6 +48,10 @@
   <a href="https://hacktoberfest.com/">
     <img src="https://img.shields.io/badge/Open%20Source-Super%20Contributor-FDFF00?style=for-the-badge&logo=github&logoColor=black" alt="Super Contributor" />
   </a>
+</p>
+
+<p align="center">
+  <img src="./open-source-gigs.jpg" alt="Open Source Gigs - Hacktoberfest Badges" width="100%" />
 </p>
 
 <!-- Rajini-Style Dotted Title Card -->
