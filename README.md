@@ -1,11 +1,11 @@
 <!-- Profile Views Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=yogeshbamane16&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
-<!-- Rajini-Style SUPER / YOUR NAME / CONTRIBUTOR Intro -->
+<!-- Rajini-Style SUPER / YOGESHWAR / CONTRIBUTOR Intro -->
 <p align="center">
-  <img src="./super-contributor.svg?v=4" alt="Super Contributor Intro" width="100%" />
+  <img src="./super-contributor.svg?v=5" alt="Super Contributor Intro" width="100%" />
 </p>
 
 <!-- Hacktoberfest Badges (Right Below the Title Card) -->
@@ -26,7 +26,7 @@
   <a href="https://x.com/YOUR_X_HANDLE">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:yogeshwarb07@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://YOUR_PORTFOLIO_URL">
@@ -43,7 +43,7 @@ Hi, I'm **YOGESHWAR BAMANE**!
 
 - Open to collaborate on: Interesting & impactful open-source projects
 - Reach me: **yogeshwarb07@gmail.com**
-- I'm Competitve Programmer
+- I'm a Competitive Programmer
 
 ---
 
@@ -58,5 +58,5 @@ Hi, I'm **YOGESHWAR BAMANE**!
 ### `Contribution Graph`
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=ffffff&line=00d4ff&point=fdff00&area=true&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yogeshbamane16&bg_color=0d1117&color=ffffff&line=00d4ff&point=fdff00&area=true&hide_border=true" alt="Contribution Graph" />
 </p>
